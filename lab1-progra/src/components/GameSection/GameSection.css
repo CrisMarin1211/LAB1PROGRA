@@ -1,0 +1,58 @@
+.games-section {
+  padding: 0;
+}
+
+.games-section-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0px 30px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.games-section-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #474747;
+  margin: 0;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
+  background-color: #ccc;
+}
+
+.games-section-link {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e60012;
+  text-decoration: none;
+  border-bottom: 2px solid #e60012;
+  padding-bottom: 2px;
+}
+
+.games-section-link:hover {
+  opacity: 0.8;
+  color: #e60012;
+}
+
+.games-grid {
+  display: flex;
+  gap: 40px;
+  margin-left: 30px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+}
+
+.games-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.game-card {
+  scroll-snap-align: start;
+  width: 268px;
+  height: 457px;
+}

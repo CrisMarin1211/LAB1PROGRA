@@ -1,0 +1,32 @@
+.explorar-con {
+  padding: 20px 0;
+}
+
+.explorar-con-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #474747;
+  padding: 0 30px 0px;
+}
+
+.explorar-con-banner-wrapper {
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0 30px;
+}
+
+.explorar-con-banner {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.explorar-con-content {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  color: #474747;
+}

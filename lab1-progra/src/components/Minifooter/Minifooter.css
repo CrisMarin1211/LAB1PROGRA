@@ -1,0 +1,14 @@
+.minifooter-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+
+
+}
+
+.minifooter-img img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

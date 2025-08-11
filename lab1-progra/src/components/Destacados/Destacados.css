@@ -1,0 +1,88 @@
+.container-destacados{
+  margin: 30px;
+}
+
+.destacados-list {
+  display: flex;
+  gap: 25px;
+  padding: 0 10px;
+}
+
+.destacados-card:last-child {
+  margin-right: 0;
+}
+
+.destacados-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 270px;
+  height: 330px;
+  /* flex: 0 0 260px; */
+  border: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
+}
+
+.container-destacados h2 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  color: #333;
+  text-align:left;
+  padding-left: 10px;
+}
+
+.destacados-card img {
+  width: 100%;
+  display: block;
+}
+
+.destacados-card h3 {
+  text-align: start;
+  font-size: 16px;
+  font-weight: 600;
+  /* padding: 12px 20px 0; */
+  padding: 12px 15px;
+  color: #333;
+  margin: 0;
+}
+
+.info-b {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 12px 16px 16px;
+}
+
+.btn {
+  padding: 4.8px 12.8px;
+  border-radius: 20px;
+  font-size: 13.6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn.red {
+  background-color: #e60012;
+  color: #fff;
+}
+
+.btn.blue {
+  background-color: #3366cc;
+  color: #fff;
+}
+
+.platform {
+  font-size: 13.6px;
+  color: #555;
+  border-left: 3px solid #e60012;
+  padding-left: 6px;
+  margin-top: 0;
+}

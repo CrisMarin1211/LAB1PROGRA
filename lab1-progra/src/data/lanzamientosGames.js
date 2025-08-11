@@ -1,0 +1,42 @@
+export const lanzamientosGames = [
+  {
+    id: 1,
+    title: "Donkey Kong™ Bananza",
+    image: "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/6800a92c5ec24183af3990c7b9684842_1024",
+    releaseDate: "17/07/25",
+    price: "359.900,00",
+    category: "Juegos",
+    imagetopBadge: "-",
+  },
+  {
+    id: 2,
+    title: "Super Mario Party™ Jamboree – Nintendo Switch",
+    image: "https://assets.nintendo.com/image/fetch/q_auto/f_auto/https://atum-img-lp1.cdn.nintendo.net/i/c/1a116bc644384bccb30007f33efc45c0_1024",
+    releaseDate: "24/07/25",
+    price: "390.900,00",
+    category: "Juegos",
+    imagetopBadge: "-",
+  },
+  {
+    id: 3,
+    title: "Romancing SaGa 2: Revenge of the Seven- Nintendo switch 2",
+    image: "https://cdn.cdkeys.com/496x700/media/catalog/product/r/o/romancing_saga_2-_revenge_of_the_seven.png",
+    releaseDate: "31/07/25",
+    price: "136.500,00",
+    oldPrice: "195.000,00",
+    discount: 30,
+    category: "Juegos",
+    offer: "La oferta termina en: 3 días",
+    imagetopBadge: "-",
+  },
+  {
+    id: 4,
+    title: "Chillin' by the Fire",
+    image: "https://pbs.twimg.com/media/GyCr5QAXcAAkmx0?format=jpg&name=medium",
+    releaseDate: "31/07/25",
+    price: "60.000,00",
+    category: "Juegos",
+    new: true,
+    imagetopBadge: "-",
+  }
+];

@@ -1,0 +1,34 @@
+.game-store-section {
+  padding: 20px 0;
+}
+
+.game-store-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #474747;
+  padding: 0 30px 20px;
+}
+
+
+.game-store-banner-wrapper {
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 0 30px;
+
+}
+
+.game-store-banner {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.game-store-info {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  color:#474747;
+}
